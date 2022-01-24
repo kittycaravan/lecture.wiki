@@ -1,9 +1,15 @@
 java exe 파일 만들어주는 프로그램
+
 Launch4j
+
 다운로드:
+
 https://sourceforge.net/projects/launch4j/			
+
 사용법1	https://hydok.tistory.com/15			
+
 사용법2	https://yangyag.tistory.com/139			
+
 							
 내 작업법 정리:	
 0.준비	이클	해당 pj 우클-export-java-Runnable jar file				
