@@ -3,7 +3,7 @@ java exe 파일 만들어주는 프로그램		Launch4j 	다운로드:	https://so
 			사용법2	https://yangyag.tistory.com/139			
 							
 내 작업법 정리:	
-0.준비	이클	해당 pj 우클-export-runnable jar file				
+0.준비	이클	해당 pj 우클-export-java-Runnable jar file				
 			launch configuration - 메인 클래스를 선택해주기 (다른 프로젝트도 다나오니 주의)				
 			Export destination - 경로 지정해주기 jar 저장할				
 			finish				
