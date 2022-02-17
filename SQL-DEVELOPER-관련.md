@@ -3,12 +3,12 @@
 
 
 
-SQL DEVELOPER 에서 기존 테이블의 데이터를 INSERT 문으로 뽑아내는 방법:
+- SQL DEVELOPER 에서 기존 테이블의 데이터를 INSERT 문으로 뽑아내는 방법:
 https://www.fwantastic.com/2019/12/oracle-sql-developer-insert.html
 
 
 
-sql developer 단축키:
+- sql developer 단축키:
 https://jhnyang.tistory.com/325 https://break-over.tistory.com/30
 
 c: ctrl s:shift a:alt
