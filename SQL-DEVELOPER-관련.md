@@ -2,8 +2,10 @@ SQL DEVLOPER 다운로드:
 오라클 홈-서포트-sw다운-developer tool-sql developer-Windows 64-bit with JDK 8 included
 
 
+
 SQL DEVELOPER 에서 기존 테이블의 데이터를 INSERT 문으로 뽑아내는 방법:
 https://www.fwantastic.com/2019/12/oracle-sql-developer-insert.html
+
 
 
 sql developer 단축키:
