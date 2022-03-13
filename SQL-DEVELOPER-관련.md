@@ -1,6 +1,9 @@
 - SQL DEVLOPER 다운로드:
 오라클 홈-서포트-sw다운-developer tool-sql developer-Windows 64-bit with JDK 8 included
 
+- UTF-8 설정
+메뉴-도구-환경설정-environment-인코딩 수정
+
 
 
 - SQL DEVELOPER 에서 기존 테이블의 데이터를 INSERT 문으로 뽑아내는 방법:
