@@ -1,6 +1,6 @@
 https://sub0709.tistory.com/58
 
-https://rudalskim.tistory.com/96 단축키 바꾸기 : ctrl + k 하고 s
+
 
 go to bracket : ctrl + shift + \\ : () 또는 {} 괄호의 시작점이나 끝점으로 이동함
 
@@ -29,3 +29,9 @@ ctrl + d 로 선택된 텍스트를 선택취소할때 사용. ctrl + k 를 누�
 
 관련 유튜브:
 https://www.youtube.com/watch?v=mh-0twurNRE&list=PLo62a3P8P8boTKu1KyTPuKNLavkS-8-gL
+
+= 단축키 내 입맛대로 바꾸기 =
+https://rudalskim.tistory.com/96 단축키 바꾸기 : ctrl + k 하고 s
+
+* 추천 *
+삭제 단축키는 ctrl + shift + k 에서 ctrl + d 로 바꾸기
