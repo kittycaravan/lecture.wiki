@@ -1,0 +1,23 @@
+https://sub0709.tistory.com/58
+
+go to bracket : ctrl + shift + \
+() 또는 {} 괄호의 시작점이나 끝점으로 이동함
+
+go to definition : f12
+커서가 있는 함수/변수가 선언된 위치로 커서 이동.
+
+
+Selection
+
+텍스트 선택후 같은 텍스트 선택 : ctrl + d
+텍스트를 선택한 후에 동일한 텍스트를 추가로 선택하고 싶을때 사용.
+텍스트 선택후 같은 텍스트 건너뛰기 : ctrl + k
+ctrl + d 로 선택된 텍스트를 선택취소할때 사용. ctrl + k 를 누른후 ctrl + d를 누르면 됨.
+텍스트 선택후 같은 텍스트 모두 선택 : ctrl + f2
+선택된 텍스트와 동일한 텍스트를 모두 선택.
+텍스트 선택후 되돌리기 : ctrl + u
+이전 선택 상태로 되돌림. ctrl + d 를 5번 하고 ctrl + u 를 1번 하면 ctrl + d 를 4번 한 상태가 됨.
+
+
+관련 유튜브:
+https://www.youtube.com/watch?v=mh-0twurNRE&list=PLo62a3P8P8boTKu1KyTPuKNLavkS-8-gL
