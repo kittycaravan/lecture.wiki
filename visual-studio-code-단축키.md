@@ -1,8 +1,6 @@
 https://sub0709.tistory.com/58
 
-go to bracket : ctrl + shift + \\ 
-
-() 또는 {} 괄호의 시작점이나 끝점으로 이동함
+go to bracket : ctrl + shift + \\ : () 또는 {} 괄호의 시작점이나 끝점으로 이동함
 
 go to definition : f12
 커서가 있는 함수/변수가 선언된 위치로 커서 이동.
