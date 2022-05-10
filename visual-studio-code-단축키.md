@@ -1,5 +1,7 @@
 https://sub0709.tistory.com/58
 
+https://rudalskim.tistory.com/96 단축키 바꾸기
+
 go to bracket : ctrl + shift + \\ : () 또는 {} 괄호의 시작점이나 끝점으로 이동함
 
 go to definition : f12
