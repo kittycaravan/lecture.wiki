@@ -35,3 +35,5 @@ https://rudalskim.tistory.com/96 단축키 바꾸기 : ctrl + k 하고 s
 
 * 추천 *
 삭제 단축키는 ctrl + shift + k 에서 ctrl + d 로 바꾸기
+줄 복사 단축키는 ctrl + alt + 아래키 또는 위키 로 바꾸기
+
