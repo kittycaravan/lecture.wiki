@@ -3,7 +3,7 @@ https://sub0709.tistory.com/58
 
 [Visual Studio Code 단축키 1](https://demun.github.io/vscode-tutorial/shortcuts/)
 
-코드 정리 단축키 : (영역블럭 지정 후) ctrl + k 누른상태에서 f
+코드 정리 ( 여러 코드의 탭 간격 등을 한번에 맞춰 주는거 ) 단축키 : (영역블럭 지정 후) ctrl + k 누른상태에서 f
 
 현재 줄 코드 복사 : shift + alt + (위/아래)
 
