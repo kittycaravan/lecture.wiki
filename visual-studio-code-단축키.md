@@ -1,6 +1,17 @@
 https://sub0709.tistory.com/58
 
 
+[Visual Studio Code 단축키 1](https://demun.github.io/vscode-tutorial/shortcuts/)
+
+코드 정리 단축키 : (영역블럭 지정 후) ctrl + k 누른상태에서 f
+
+현재 줄 코드 복사 : shift + alt + (위/아래)
+
+현재 코드 영역(블럭등으로 이루어진) 열기/닫기 : ctrl + shift + ( [ 또는 ] )
+
+디버그 창 닫기 : ctrl + j
+
+
 
 go to bracket : ctrl + shift + \\ : () 또는 {} 괄호의 시작점이나 끝점으로 이동함
 
