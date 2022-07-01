@@ -51,7 +51,7 @@ https://rudalskim.tistory.com/96 단축키 바꾸기 : ctrl + k 하고 s 하면 
 
 1. 삭제 단축키는 ctrl + shift + k 에서 ctrl + d 로 바꾸기
 
-2. 줄 복사 단축키는 ctrl + alt + 아래키 또는 위키 로 바꾸기
+2. 줄 복사 단축키는 "줄 복사" 검색 후 ctrl + alt + 아래키 또는 위키 로 바꾸기
 
 3. "탐색기" 검색 후 보기:탐색기 표시의 단축키를 ctrl + 1 로 변경
 
