@@ -9,4 +9,4 @@
 
 3>
 
-1. Editor - spelling - encoding - default (UTF-8) 로 바꾸고 Apply
+1. general - Editor - spelling - encoding - default (UTF-8) 로 바꾸고 Apply
