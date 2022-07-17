@@ -1,12 +1,20 @@
 1>
 
-1. 윈도 - 환경설정
+1. 윈도 - 환경설정(preferences)
 2. general - content types - java class file - default encoding 항목에 UTF-8 써주고 update.
 
 2>
 
-1. general - workspace -text file encoding - other 을 UTF-8 로 바꾸고 apply. 이미 되어있으면 그대로 두시고..
+1. 윈도 - 환경설정(preferences)
+2. general - workspace -text file encoding - other 을 UTF-8 로 바꾸고 apply. 이미 되어있으면 그대로 두시고..
 
 3>
 
-1. general - Editor - spelling - encoding - default (UTF-8) 로 바꾸고 Apply
+1. 윈도 - 환경설정(preferences)
+2. general - Editor - spelling - encoding - default (UTF-8) 로 바꾸고 Apply
+
+4>
+
+1. 윈도 - 환경설정(preferences)
+2. 상단 찾기란에 "encoding" 이라고 치고 검색해서 나온
+  web - css files, html files, jsp files, xml files 4군데에 각각 encoding을 "ISO 10646/Unicode(UTF-8)" 로 바꾸고 apply.
