@@ -15,7 +15,7 @@ alt - shift - 숫자 : 번호 북마크 이동
 
 
 [내 방식(안드로이드 스튜디오 식) 북마크용 단축키]
-window-preferences-general-keys-상단 검색창에 book
+window-preferences-general-keys-상단 검색창에 "book" 으로 검색한 결과에서 각각 수정
 
 1.북마크 지정 2번 에서 9번을 alt + 번호 에서 ctrl + shift + 번호로.
 
