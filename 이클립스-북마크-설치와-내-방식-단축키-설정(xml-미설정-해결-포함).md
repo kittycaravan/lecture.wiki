@@ -1,8 +1,25 @@
+[북마크 플러그인(코드 즐겨찾기) 설치하기] 
+설명 : 
+https://badayak.com/3585 
+
+플러그인 다운: 
+https://marketplace.eclipse.org/content/quick-bookmarks-plugin
+
+설치 후 단축키: 
+ctrl-b : 북마크 생성,제거 
+ctrl-p : 이전 북마크 
+ctrl-n : 다음 북마크 
+alt - 숫자 : 번호 북마크 생성 
+alt - shift - 숫자 : 번호 북마크 이동
+(기본 단축키가 이것들인데 내 맘에 안들어서 아래 참고해서 바꿈)
+
 
 [내 방식(안드로이드 스튜디오 식) 북마크용 단축키]
 window-preferences-general-keys-상단 검색창에 book
 1.북마크 지정을 2~9를 alt + 번호 에서 ctrl + shift + 번호로.
-2.북마크 이동을 2~9를 alt + shift + 번호 에서 ctrl + 번호로
+2.북마크 이동을 2~9를 alt + shift + 번호 에서 ctrl + 번호로.
+
+alt
 
 
 
