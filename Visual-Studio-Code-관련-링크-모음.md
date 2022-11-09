@@ -7,7 +7,10 @@ f1 누르고 launch.json 입력 후 메뉴 중 >launch.json 열기를 선택하�
 
 [Visual Studio Code 설치와 한글 설정 방법](https://yjshin.tistory.com/entry/%EA%B0%9C%EB%B0%9C%EB%8F%84%EA%B5%AC-VSCode-%EC%84%A4%EC%B9%98%EC%99%80-%ED%95%9C%EA%B8%80-%EC%84%A4%EC%A0%95-%EB%B0%A9%EB%B2%95)
 
-[Visual Studo Code 삭제(3폴더를 지워야 완벽 삭제 됨)](https://citylock77.tistory.com/142)
+[Visual Studo Code 삭제(2개 폴더를 지워야 완벽 삭제 됨)](https://citylock77.tistory.com/142)
+- c:\user\사용자이름\.vscode
+- c:\user\사용자이름\Appdata\Roaming\Code
+- 윈도우r - appwiz.cpl - vsc 삭제
 
 [Visual Studio Code 단축키 1](https://demun.github.io/vscode-tutorial/shortcuts/)
 
