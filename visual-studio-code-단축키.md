@@ -49,7 +49,7 @@ https://rudalskim.tistory.com/96 단축키 바꾸기 : ctrl + k 하고 s 하면 
 
 * 추천 *
 
-1. 삭제 단축키는 ctrl + shift + k 에서 ctrl + d 로 바꾸기
+1. 삭제 단축키는 ctrl + shift + k 에서 ctrl + d 로 바꾸기 (제목이 없는 새파일은 겹치니까 지우고)
 
 2. 줄 복사 단축키는 "줄 복사" 검색 후 ctrl + alt + 아래키 또는 위키 로 바꾸기
 
