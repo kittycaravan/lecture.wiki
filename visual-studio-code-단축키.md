@@ -57,4 +57,9 @@ https://rudalskim.tistory.com/96 단축키 바꾸기 : ctrl + k 하고 s 하면 
 
 4. "새파일" 검색 후 파일:새 파일 의 단축키를 ctrl + n 로 변경.(제목이 없는 새파일은 겹치니까 지우고)
 
+5. "editor.action.transformTo" 검색 후
+  단어의 첫문자를 대문자 : ctrl+sh+alt+ t
+  단어를 대문자 : ctrl+sh+alt+ u
+  단어를 소문자 : ctrl+sh+alt+ l
+  단어를 snake표기법 : ctrl+sh+alt+ s
 
