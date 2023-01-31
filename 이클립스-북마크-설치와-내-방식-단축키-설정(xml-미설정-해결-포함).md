@@ -7,7 +7,12 @@ https://marketplace.eclipse.org/content/quick-bookmarks-plugin
 
 이클립스 내 검색:메뉴-help-eclipse marketplace-search ( bookmark ) 로 검색 후 Quick Bookmarks 1.3.1 설치
 
-sts3 내 검색:메뉴-help-eclipse User Storage-Open Marketplace Favorites...-search탭 ( bookmark ) 로 검색 후 Quick Bookmarks 1.3.1 설치
+sts3 는 설치 안됨..
+(자체 bookmarks 써야함. 적당히 쓸만하긴 함. 
+ctrl-b : 북마크 설정
+ctrl+shift+b : show in 북마크
+ctrl+alt+b : show view 북마크
+..로 설정해서 씀)
 
 설치 후 단축키: 
 ctrl-b : 북마크 생성,제거 
