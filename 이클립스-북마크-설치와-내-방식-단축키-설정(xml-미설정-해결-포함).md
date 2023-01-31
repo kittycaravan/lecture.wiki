@@ -5,6 +5,10 @@ https://badayak.com/3585
 플러그인 다운: 
 https://marketplace.eclipse.org/content/quick-bookmarks-plugin
 
+이클립스 내 검색:메뉴-help-eclipse marketplace-search ( bookmark ) 로 검색 후 Quick Bookmarks 1.3.1 설치
+
+sts3 내 검색:메뉴-help-eclipse User Storage-Open Marketplace Favorites...-search탭 ( bookmark ) 로 검색 후 Quick Bookmarks 1.3.1 설치
+
 설치 후 단축키: 
 ctrl-b : 북마크 생성,제거 
 ctrl-p : 이전 북마크 
