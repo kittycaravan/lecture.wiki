@@ -11,7 +11,7 @@
 3>
 
 1. 윈도 - 환경설정(preferences)
-2. general - Editor - spelling - encoding - default (UTF-8) 로 바꾸고 Apply
+2. general - Editor - Text Editor - spelling - encoding - default (UTF-8) 로 바꾸고 Apply
 
 4>
 
