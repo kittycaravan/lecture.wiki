@@ -19,3 +19,10 @@ https://dev.mysql.com/downloads/windows/installer/8.0.html
 
 . 암호 및 암호반복 입력 : root , root 로 입력하세요 ( 다른거 하면 나중에 까먹어서 헤메고 제가 짠 프로그램 소스에서 직접 다 수정해야 함 )
 
+
+
+
+
+. 세이프모드 해제 ( 안하면 delete , update 등이 안됨 )
+: 메뉴-edit-pref...-sql editor-스크롤 좀 내려보기-other-safe update 체크해제하기. 끝.
+
