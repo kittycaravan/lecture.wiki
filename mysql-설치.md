@@ -24,5 +24,5 @@ https://dev.mysql.com/downloads/windows/installer/8.0.html
 
 
 . 세이프모드 해제 ( 안하면 delete , update 등이 안됨 )
-: 메뉴-edit-pref...-sql editor-스크롤 좀 내려보기-other-safe update 체크해제하기. 끝.
+: 메뉴-edit-pref...-sql editor-스크롤 좀 내려보기-other-safe update 체크해제하기. 워크벤치 껐다 켜. 끝.
 
