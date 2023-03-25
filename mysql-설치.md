@@ -7,7 +7,15 @@ https://dev.mysql.com/downloads/windows/installer/8.0.html
 
 . 실행
 
+. 커스텀 선택
 
+. << 눌러서 오른쪽 리스트 일단 다 지우기
 
+. mysql server 추가
+
+. application - mysql workbench - 추가
+
+. 설치 쭉 진행 .. next next 쭉쭉..
 
 . 암호 및 암호반복 입력 : root , root 로 입력하세요 ( 다른거 하면 나중에 까먹어서 헤메고 제가 짠 프로그램 소스에서 직접 다 수정해야 함 )
+
