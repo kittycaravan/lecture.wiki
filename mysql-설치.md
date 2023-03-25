@@ -38,6 +38,8 @@ https://dev.mysql.com/downloads/windows/installer/8.0.html
 
 ![](https://github.com/kittycaravan/lecture/blob/main/%EC%BA%A1%EC%B3%90_%EC%9D%B4%EB%AF%B8%EC%A7%80%EB%93%A4/mysql_workbench%EC%84%A4%EC%B9%98%EC%BA%A1%EC%B3%90/i_011.png)
 
+. 암호 및 암호반복 입력 : root , root 로 입력하세요 ( 다른거 하면 나중에 까먹어서 헤메고 제가 짠 프로그램 소스에서 직접 다 수정해야 함 )
+
 ![](https://github.com/kittycaravan/lecture/blob/main/%EC%BA%A1%EC%B3%90_%EC%9D%B4%EB%AF%B8%EC%A7%80%EB%93%A4/mysql_workbench%EC%84%A4%EC%B9%98%EC%BA%A1%EC%B3%90/i_012.png)
 
 ![](https://github.com/kittycaravan/lecture/blob/main/%EC%BA%A1%EC%B3%90_%EC%9D%B4%EB%AF%B8%EC%A7%80%EB%93%A4/mysql_workbench%EC%84%A4%EC%B9%98%EC%BA%A1%EC%B3%90/i_013.png)
@@ -49,8 +51,6 @@ https://dev.mysql.com/downloads/windows/installer/8.0.html
 ![](https://github.com/kittycaravan/lecture/blob/main/%EC%BA%A1%EC%B3%90_%EC%9D%B4%EB%AF%B8%EC%A7%80%EB%93%A4/mysql_workbench%EC%84%A4%EC%B9%98%EC%BA%A1%EC%B3%90/i_016.png)
 
 
-
-. 암호 및 암호반복 입력 : root , root 로 입력하세요 ( 다른거 하면 나중에 까먹어서 헤메고 제가 짠 프로그램 소스에서 직접 다 수정해야 함 )
 
 
 
