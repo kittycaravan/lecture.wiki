@@ -11,10 +11,10 @@ https://dev.mysql.com/downloads/windows/installer/8.0.html
 
 ![](https://github.com/kittycaravan/lecture/blob/main/%EC%BA%A1%EC%B3%90_%EC%9D%B4%EB%AF%B8%EC%A7%80%EB%93%A4/mysql_workbench%EC%84%A4%EC%B9%98%EC%BA%A1%EC%B3%90/i_001.png)
 
-. << 눌러서 오른쪽 리스트 일단 다 지우기
 
 ![](https://github.com/kittycaravan/lecture/blob/main/%EC%BA%A1%EC%B3%90_%EC%9D%B4%EB%AF%B8%EC%A7%80%EB%93%A4/mysql_workbench%EC%84%A4%EC%B9%98%EC%BA%A1%EC%B3%90/i_002.png)
 
+. << 눌러서 오른쪽 리스트 일단 다 지우기
 . mysql server 추가
 . application - mysql workbench - 추가
 
