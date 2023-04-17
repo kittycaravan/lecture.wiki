@@ -10,6 +10,8 @@
 
 ---
 
+***
+
 [링크 텍스트](링크 URL): 링크(Link)를 만들 때 사용됩니다. 예를 들어, [GitHub](https://github.com)은 "GitHub"라는 링크 텍스트를 클릭하면 "https://github.com/" 주소로 이동하는 링크를 나타냅니다.
 
 ![대체 텍스트](이미지 URL): 이미지(Image)를 삽입할 때 사용됩니다. 예를 들어, ![Git 로고](https://git-scm.com/images/logos/downloads/Git-Icon-1788C.png)은 "Git 로고"라는 대체 텍스트를 가진 이미지를 삽입합니다.
