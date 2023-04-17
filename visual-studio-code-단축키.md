@@ -41,7 +41,7 @@ https://www.youtube.com/watch?v=mh-0twurNRE&list=PLo62a3P8P8boTKu1KyTPuKNLavkS-8
 
 
 # 단축키 내 입맛대로 바꾸기
-https://rudalskim.tistory.com/96 단축키 바꾸기 : ctrl + k 하고 s 하면 단축키 변경 화면이 나옴.
+https://rudalskim.tistory.com/96  단축키 바꾸기 : ctrl + k 하고 s 하면 단축키 변경 화면이 나옴.
 
 여기에서 "줄 삭제" 또는 "ctrl + k" 식으로 검색도 가능함
 
