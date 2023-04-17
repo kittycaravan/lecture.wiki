@@ -3,6 +3,8 @@ https://sub0709.tistory.com/58
 
 [Visual Studio Code 단축키 1](https://demun.github.io/vscode-tutorial/shortcuts/)
 
+# 단축키
+
 코드 정리 ( 여러 코드의 탭 간격 등을 한번에 이쁘게 맞춰 주는거 ) 단축키 
 : 정리 할 부분 드래그해서 블럭 지정 후 ctrl + k 누른상태에서 f
 
@@ -44,7 +46,7 @@ https://www.youtube.com/watch?v=mh-0twurNRE&list=PLo62a3P8P8boTKu1KyTPuKNLavkS-8
 
 
 
-= 단축키 내 입맛대로 바꾸기 =
+# 단축키 내 입맛대로 바꾸기
 https://rudalskim.tistory.com/96 단축키 바꾸기 : ctrl + k 하고 s 하면 단축키 변경 화면이 나옴.
 
 여기에서 "줄 삭제" 또는 "ctrl + k" 식으로 검색도 가능함
