@@ -16,7 +16,7 @@ https://sub0709.tistory.com/58
 * go to definition : f12 - 커서가 있는 함수/변수가 선언된 위치로 커서 이동.
 
 
-Selection
+## Selection
 
 * 텍스트 선택 후 같은 텍스트 선택 : ctrl + d
 
@@ -45,7 +45,7 @@ https://rudalskim.tistory.com/96 단축키 바꾸기 : ctrl + k 하고 s 하면 
 
 여기에서 "줄 삭제" 또는 "ctrl + k" 식으로 검색도 가능함
 
-* 추천 *
+## 추천
 
 1. 삭제 단축키는 ctrl + shift + k 에서 ctrl + d 로 바꾸기 
 
