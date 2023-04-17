@@ -42,6 +42,7 @@ ctrl + d 로 선택된 텍스트를 선택취소할때 사용. ctrl + k 를 누�
 https://www.youtube.com/watch?v=mh-0twurNRE&list=PLo62a3P8P8boTKu1KyTPuKNLavkS-8-gL
 
 
+
 = 단축키 내 입맛대로 바꾸기 =
 https://rudalskim.tistory.com/96 단축키 바꾸기 : ctrl + k 하고 s 하면 단축키 변경 화면이 나옴.
 
@@ -57,7 +58,11 @@ https://rudalskim.tistory.com/96 단축키 바꾸기 : ctrl + k 하고 s 하면 
 
 4. "새파일" 검색 후 파일:새 파일 의 단축키를 ctrl + n 로 변경.(제목이 없는 새파일은 겹치니까 지우고)
 
-5. "editor.action.transformTo" 검색 후
+5. "새폴더" 검색 후 파일:새 폴더 의 단축키를 ctrl + shift + n 으로 변경.
+: 하려고 하면 바인딩 된게 하나 있다고 링크나오는데 누르면 새창열기가 이 키로 잡혀있다고 나오는데 우클릭해서 지우고,
+이걸 등록하기
+
+6. "editor.action.transformTo" 검색 후
 
   단어의 첫문자를 대문자 : ctrl+sh+alt+ t
 
