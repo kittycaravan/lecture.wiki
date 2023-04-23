@@ -66,6 +66,9 @@ https://rudalskim.tistory.com/96 <br>
 : 하려고 하면 바인딩 된게 하나 있다고 링크나오는데 누르면 새창열기가 이 키로 잡혀있다고 나오는데 우클릭해서 지우고,
 이걸 등록하기
 
+* "보기: 기본 사이드 바 가시성 전환" 이 ctrl + b 가 기본값인데 이클립스 단축키랑 같이 맞추기 = ctrl + m 으로
+
+
 *  "editor.action.transformTo" 검색 후
 
   단어의 첫문자를 대문자 : ctrl+sh+alt+ t
