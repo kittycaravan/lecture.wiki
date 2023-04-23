@@ -15,6 +15,10 @@ https://sub0709.tistory.com/58
 
 * go to definition : f12 - 커서가 있는 함수/변수가 선언된 위치로 커서 이동.
 
+* 현재 편집창 최대로 확대/원래크기로 토글 : ctrl + b
+
+* 터미널 등 탭 화면들 감추기/보이기 토글 : ctrl+ j
+
 
 ## Selection
 
