@@ -19,6 +19,10 @@ https://sub0709.tistory.com/58
 
 * 터미널 등 탭 화면들 감추기/보이기 토글 : ctrl+ j
 
+* 함수 선언 위치로 이동 : f12
+
+* 함수를 참조하는 모든 위치 확인 : shift + f12 (미확인)
+
 
 ## Selection
 
