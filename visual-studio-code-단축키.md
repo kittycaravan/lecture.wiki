@@ -86,3 +86,4 @@ https://rudalskim.tistory.com/96 <br>
 
   단어를 snake표기법 : ctrl+sh+alt+ s (<< 이건 그냥 소문자로 되네)
 
+* 탐색기에서 폴더 축소 : ctrl + alt + sh + -
