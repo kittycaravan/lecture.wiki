@@ -67,7 +67,7 @@ File Types에서 *.xml을 선택하신 후
 - 검색에 ctrl+2 (띄어쓰지말고) 하고 나오는 다른애들 다 단축키 지우기
 
 
-4. 북마크 간 전환 키 설정..은 얘는 못함. 그래서 그냥 book마크 메뉴를 ctrl + b 로 지정하겠음
+4. 북마크 간 전환 키 설정..은 sts3 는 못함. 그래서 그냥 book마크 메뉴를 ctrl + b 로 지정하겠음
 - book 으로 검색
 - show view (bookmarks) 를 ctrl + b 로
 
