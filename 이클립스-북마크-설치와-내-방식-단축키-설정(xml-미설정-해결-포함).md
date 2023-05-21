@@ -43,6 +43,9 @@ File Types에서 *.xml을 선택하신 후
 만약 File Types에 *.xml 없을 경우 Add로 추가 후 진행하면 된다.
 
 
+## 추천 단축키 커스텀
+* 단축키 커스텀 메뉴 - 메뉴-윈도-pre..-검색 keys 로
+* keys 메뉴에서 상단 type filter text 입력창에 명령 검색하면 됨.
 
 
 
