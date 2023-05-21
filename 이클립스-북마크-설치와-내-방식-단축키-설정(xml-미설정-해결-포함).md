@@ -47,7 +47,18 @@ File Types에서 *.xml을 선택하신 후
 * 단축키 커스텀 메뉴 - 메뉴-윈도-pre..-검색 keys 로
 * keys 메뉴에서 상단 type filter text 입력창에 명령 검색하면 됨.
 
+0. 이 키 설정 화면도 자주 왔다갔다 해야되니까 단축키 지정해두겠음
+- key 로 검색
+- preferences (general > keys) 고르고 우리 vsc 때의 단축키 지정 창 띄우는 단축키인 ctrl + k 하고 s 로 하겠음 (누를 때는 엔터도 한번 눌러줘야함. 불편)
 
+1. package 익스플로러 창으로 커서 바로가게 하는 단축키 지정 ( ctrl + ` ) 추천
+- 검색에 package 로 검색
+- 나온 것들 중 show in (package explorer) 선택
+- binding 클릭하고 단축키 ctrl + ` 눌러주고 apply 하면 됨.
+
+2. 에디터 창 ( 우리가 코딩하는 창 ) 으로 커서 바로가게 하는 키
+- 검색에 f12 (단축키 지정된걸 검색하는 것도 됨) 나 activate editor 로 검색
+- ctrl + 1 로 바꾸기 ( 기존 f12 를 백스페이스 눌러서 지우고 해야 됨. 안그러면 조합형 단축키가 됨)
 
 
 
