@@ -16,7 +16,9 @@ https://sourceforge.net/projects/launch4j/
 				
 launch configuration - 메인 클래스를 선택해주기 (다른 프로젝트도 다나오니 주의)				
 
-Export destination - 경로 지정해주기 jar 저장할	
+Export destination - 경로 지정해주기 (jar 저장할 곳 지정임. 바탕화면 같은곳에 하셔도 됨 ) 
+
+파일명은 그냥 a.jar 나 a 만입력하셔도 됨.
 			
 finish		
 		
