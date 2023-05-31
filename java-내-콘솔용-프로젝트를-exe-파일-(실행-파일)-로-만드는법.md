@@ -12,10 +12,14 @@ https://sourceforge.net/projects/launch4j/
 
 							
 내 작업법 정리:	
-0.준비	이클	해당 pj 우클-export-java-Runnable jar file				
+0.준비	이클	해당 pj 우클-export-java-Runnable jar file
+				
 			launch configuration - 메인 클래스를 선택해주기 (다른 프로젝트도 다나오니 주의)				
-			Export destination - 경로 지정해주기 jar 저장할				
-			finish				
+
+			Export destination - 경로 지정해주기 jar 저장할	
+			
+			finish		
+		
 1. Launch4j 다운						
 
 2. // 설치						
