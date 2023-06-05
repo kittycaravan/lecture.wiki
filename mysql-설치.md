@@ -53,6 +53,7 @@ https://dev.mysql.com/downloads/windows/installer/8.0.html
 ![](https://github.com/kittycaravan/lecture/blob/main/%EC%BA%A1%EC%B3%90_%EC%9D%B4%EB%AF%B8%EC%A7%80%EB%93%A4/mysql_workbench%EC%84%A4%EC%B9%98%EC%BA%A1%EC%B3%90/i_016.png)
 
 
+## mysql workbench 는 위 설치 프로그램에서 선택하면 같이 설치됨
 
 
 
