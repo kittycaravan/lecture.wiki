@@ -1,4 +1,4 @@
-. 사이트 방문
+. 사이트 방문 (2023.06.05 기준 8.0.33.0 설치 중)
 https://dev.mysql.com/downloads/windows/installer/8.0.html
 
 . 로그인 ( 아래 nothanks 누르면 되지만 그래도 오라클 가입해두는게 좋음. 최신버전 다운로드 등은 안되는 경우가 있음 )
@@ -20,7 +20,7 @@ https://dev.mysql.com/downloads/windows/installer/8.0.html
 
 ![](https://github.com/kittycaravan/lecture/blob/main/%EC%BA%A1%EC%B3%90_%EC%9D%B4%EB%AF%B8%EC%A7%80%EB%93%A4/mysql_workbench%EC%84%A4%EC%B9%98%EC%BA%A1%EC%B3%90/i_003.png)
 
-. 설치 쭉 진행 .. next next 쭉쭉..
+. 설치 쭉 진행 .. excute.. (중간에 microsoft visual c++ 설치나오면 동의함 체크 후 설치. 닫기).. next excute next 쭉쭉..
 
 ![](https://github.com/kittycaravan/lecture/blob/main/%EC%BA%A1%EC%B3%90_%EC%9D%B4%EB%AF%B8%EC%A7%80%EB%93%A4/mysql_workbench%EC%84%A4%EC%B9%98%EC%BA%A1%EC%B3%90/i_004.png)
 
@@ -28,7 +28,7 @@ https://dev.mysql.com/downloads/windows/installer/8.0.html
 
 ![](https://github.com/kittycaravan/lecture/blob/main/%EC%BA%A1%EC%B3%90_%EC%9D%B4%EB%AF%B8%EC%A7%80%EB%93%A4/mysql_workbench%EC%84%A4%EC%B9%98%EC%BA%A1%EC%B3%90/i_006.png)
 
-. 암호 및 암호반복 입력 : root , root 로 입력하세요 ( 다른거 하면 나중에 까먹어서 헤메고 제가 짠 프로그램 소스에서 직접 다 수정해야 함 )
+. 암호 및 암호반복 입력 : 꼭 root ,확인용 root 로 입력하세요 ( 다른거 하면 나중에 까먹어서 헤메고 제가 짠 프로그램 소스에서 직접 다 수정해야 함 )
 
 
 ![](https://github.com/kittycaravan/lecture/blob/main/%EC%BA%A1%EC%B3%90_%EC%9D%B4%EB%AF%B8%EC%A7%80%EB%93%A4/mysql_workbench%EC%84%A4%EC%B9%98%EC%BA%A1%EC%B3%90/i_007.png)
