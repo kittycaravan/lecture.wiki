@@ -1,7 +1,7 @@
 1>
 
-1. 윈도 - 환경설정(preferences)
-2. general - content types - java class file - default encoding 항목에 UTF-8 써주고 update.
+1. 상단 메뉴 - 윈도 - 환경설정(preferences)
+2. 좌측 - general - content types - 우측 - content types 항목 - java class file 선택 - 하단 Default encoding 항목에 UTF-8 직접 써주고 update 버튼 클릭.
 
 2>
 
