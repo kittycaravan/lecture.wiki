@@ -4,7 +4,7 @@
 2. 단축키 편한걸로 설정하기
 
 ## 추천
-1. 토글 : ctrl + 2 로
+1. 토글 : ctrl + 2 로 단축키 지정하면 좋음 ( 개인 취향 )
 2. next, previous : ctrl + alt +shift + pagup 또는 down
 
 ## 북마크 아이콘 색상 바꾸기
