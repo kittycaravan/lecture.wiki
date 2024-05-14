@@ -6,3 +6,8 @@
 ## 추천
 1. 토글 : ctrl + 2 로
 2. next, previous : ctrl + alt +shift + pagup 또는 down
+
+## 북마크 아이콘 색상 바꾸기
+bookmarks.gutterIcon 로 설정 상단 검색어 넣고
+* Specifies the border color of the bookmark icon (16진수RGB색상값 ex.FFFFFF. 외각선) 
+* Specifies the fill color of the bookmark icon (16진수RGB색상값 ex.ED90FF. 채우는 색) 
