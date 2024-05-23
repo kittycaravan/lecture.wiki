@@ -20,7 +20,9 @@ https://sub0709.tistory.com/58
 
 * go to definition : f12 - 커서가 있는 함수/변수가 선언된 위치로 커서 이동.
 
-* 현재 편집창 최대로 확대/원래크기로 토글 : ctrl + b
+* 현재 편집 창 최대로 확대/원래크기 로 토글 : ctrl + b
+* Visual Studio Code (VS Code)에서 현재 에디터 창을 최대로 만드는 단축키는 다음과 같습니다: (토글도 같음)
+: Windows/Linux: Ctrl + K, 그 다음 Z
 
 * 터미널 등 탭 화면들 감추기/보이기 토글 : ctrl+ j
 
