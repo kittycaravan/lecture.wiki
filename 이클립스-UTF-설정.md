@@ -14,7 +14,7 @@
 2. general - Editor - Text Editor - spelling - encoding - default (UTF-8) 로 바꾸고 Apply
 
 4>
-
+*. sts4는 아래 수정 항목이 없음
 1. 윈도 - 환경설정(preferences)
 2. 상단 찾기란에 "encoding" 이라고 치고 검색해서 나온
   web - css files, html files, jsp files, xml files 4군데에 각각 encoding을 "ISO 10646/Unicode(UTF-8)" 로 바꾸고 apply.
