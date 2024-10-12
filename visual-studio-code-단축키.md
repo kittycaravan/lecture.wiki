@@ -96,3 +96,4 @@ https://rudalskim.tistory.com/96 <br>
   단어를 snake표기법 : ctrl+sh+alt+ s (<< 이건 그냥 소문자로 되네)
 
 * 탐색기에서 폴더 축소 : ctrl + alt + sh + -
+* 터미널 ( react.js 개발 같은거 할 때 ) 에 포커스 이동 단축키 등록하는 거 추천함 : "터미널 포커스" 로 검색 후 "터미널: 터미널 보기에 포커스" 명령에 단축키 ctrl + 4 설정하는 거 추천함.
